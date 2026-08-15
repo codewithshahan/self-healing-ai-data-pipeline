@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-     "start": "node src/server.js",
-     "dev": "nodemon src/server.js"
+     "start": "node src/api/server.js",
+     "dev": "nodemon src/api/server.js"
   },
   "keywords": [],
   "author": "",
