@@ -1,8 +1,7 @@
 import express from "express";
 import dotenv from "dotenv";
-import { saveSnapshot, loadSnapshot } from "../pipeline/snapshot.js";
-import { computeHistoricalDelta } from "../pipeline/compare.js";
-import { classifySystemEvents } from "../pipeline/classify.js";
+import { getAdaptedMockSource } from "../collectors/mock.js";
+import { processRawIngestion } from "../pipeline/index.js";
 
 dotenv.config();
 
@@ -11,42 +10,24 @@ app.use(express.json());
 
 const PORT = process.env.PORT || 3000;
 
-app.post("/api/events", async (req, res) => {
-  const incomingRecords = req.body.records;
+app.get("/api/pipeline/test-mock", (req, res) => {
+  const source = req.query.source; // har, yahoo, or remoteok
+  const adaptedPayload = getAdaptedMockSource(source);
 
-  if (!Array.isArray(incomingRecords)) {
-    return res.status(400).json({ error: "Invalid Payload." });
+  if (!adaptedPayload) {
+    return res.status(400).json({ error: "Invalid source flag configuration." });
   }
 
   try {
-    const historicalBaseline = await loadSnapshot();
-    const deltaAnalysis = computeHistoricalDelta(historicalBaseline, incomingRecords);
-    
-    // Classify calculated changes into structured system events and risk profiles
-    const structuredAlertsTimeline = classifySystemEvents(deltaAnalysis);
-
-    await saveSnapshot(incomingRecords);
-
-    // Filter to isolate the single highest severity event currently active in the stream
-    const criticalAnomaly = structuredAlertsTimeline.find(event => event.severity === "CRITICAL");
-
-    if (criticalAnomaly) {
-      return res.json({
-        severity: "CRITICAL",
-        message: `${criticalAnomaly.details.label} lost ${Math.abs(criticalAnomaly.details.percent_change)}% of its value.`,
-        timeline: structuredAlertsTimeline
-      });
-    }
-
+    const processingResult = processRawIngestion(adaptedPayload);
     res.json({
-      severity: "HEALTHY",
-      message: "Ingestion finalized with no critical anomalies registered.",
-      timeline: structuredAlertsTimeline
+      status: "success",
+      pipeline_telemetry: processingResult.telemetry,
+      results: processingResult.data
     });
-
-  } catch (error) {
-    res.status(500).json({ error: error.message });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
   }
 });
 
-app.listen(PORT, () => console.log(`Event Classification server active on port: ${PORT}`));
+app.listen(PORT, () => console.log(`Pipeline server online on port: ${PORT}`));
