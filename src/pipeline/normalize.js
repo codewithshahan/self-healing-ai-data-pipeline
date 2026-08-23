@@ -17,10 +17,10 @@ export function normalizeRecord(record, index) {
     id: record.id ?? `entity-${index + 1}`,
     value: toNumber(record.value),
     label: typeof record.label === "string" ? record.label.replace(/\s+/g, " ").trim() : "Untitled Entry",
+    metadata: record.metadata && typeof record.metadata === "object" ? record.metadata : {},
     captured_at: new Date().toISOString()
   };
 }
-
 export function normalizeCollection(records) {
   if (!Array.isArray(records)) return [];
   return records.map((record, index) => normalizeRecord(record, index));

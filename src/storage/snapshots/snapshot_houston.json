@@ -1,0 +1,5474 @@
+[
+  {
+    "id": "1034555",
+    "value": 3080570,
+    "label": "5735 Mchard Rd, Houston, TX 77053",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 416,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/0-mchard-rd-houston-tx-77053/2385089"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "76577368",
+    "value": 1000000,
+    "label": "7411 Heather Row Ln, Houston, TX 77044",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2108,
+      "lot_size": 181,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7411-heather-row-ln-houston-tx-77044/3148143"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "86904132",
+    "value": 195000,
+    "label": "14318 Fairbuff Ln, Houston, TX 77014",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1683,
+      "lot_size": 3995,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/14318-fairbuff-ln-houston-tx-77014/3690984"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "27656483",
+    "value": 700000,
+    "label": "3210 Freshmeadows Dr, Houston, TX 77063",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3487,
+      "lot_size": 8010,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3210-freshmeadows-dr-houston-tx-77063/10681138"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "46692356",
+    "value": 439900,
+    "label": "7942 Hammerly Blvd, Houston, TX 77055",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2276,
+      "lot_size": 7630,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7942-hammerly-blvd-houston-tx-77055/3226623?lid=11184008"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "37395347",
+    "value": 528500,
+    "label": "2705 Arabelle Grv, Houston, TX 77007",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2242,
+      "lot_size": 2464,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2705-arabelle-grv-houston-tx-77007/8783882"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "81",
+    "value": 749000,
+    "label": "5222 Birdwood Rd, Houston, TX 77096",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3427,
+      "lot_size": 8910,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5222-birdwood-rd-houston-tx-77096/8004910"
+    },
+    "captured_at": "2026-08-22T08:37:45.069Z"
+  },
+  {
+    "id": "35478050",
+    "value": 610000,
+    "label": "6137 Aspen Pass Dr, Houston, TX 77345",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3849,
+      "lot_size": 9309,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6137-aspen-pass-dr-kingwood-tx-77345/3783120"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "15713731",
+    "value": 52900,
+    "label": "8323 Wilcrest Dr #0006, Houston, TX 77072",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 847,
+      "lot_size": 70599,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8323-wilcrest-dr-0006-houston-tx-77072/16901290"
+    },
+    "captured_at": "2026-08-22T13:48:00.643Z"
+  },
+  {
+    "id": "77809219",
+    "value": 395000,
+    "label": "603 Link Rd F, Houston, TX 77009",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 1838,
+      "lot_size": 1344,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/603-link-rd-f-houston-tx-77009/15745342"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "41396993",
+    "value": 139000,
+    "label": "4211 Castor St, Houston, TX 77022",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 1070,
+      "lot_size": 6520,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4211-castor-st-houston-tx-77022/3106339"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "70640103",
+    "value": 619000,
+    "label": "1411 Nashua St B, Houston, TX 77008",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2592,
+      "lot_size": 2500,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1411-nashua-st-b-houston-tx-77008/3011289"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "43894658",
+    "value": 279900,
+    "label": "231 Ravenhead Dr, Houston, TX 77034",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1930,
+      "lot_size": 7935,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/231-ravenhead-dr-houston-tx-77034/10175726"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "45423612",
+    "value": 450000,
+    "label": "11010 Overbrook Ln, Houston, TX 77042",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2087,
+      "lot_size": 9557,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/11010-overbrook-ln-houston-tx-77042/11256999"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "92410090",
+    "value": 240000,
+    "label": "5771 Belarbor St, Houston, TX 77033",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2448,
+      "lot_size": 6820,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5771-belarbor-st-houston-tx-77033/10123247"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "60188597",
+    "value": 261230,
+    "label": "10942 Dunvegan Way, Houston, TX 77013",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1510,
+      "lot_size": 7150,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/10942-dunvegan-way-houston-tx-77013/10037142"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "5681163",
+    "value": 865000,
+    "label": "1530 Sue Barnett Dr, Houston, TX 77018",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": null,
+      "square_feet": 2102,
+      "lot_size": 9060,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1530-sue-barnett-dr-houston-tx-77018/8022026"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "22822424",
+    "value": 660000,
+    "label": "15318 Beecham Dr, Houston, TX 77068",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 4497,
+      "lot_size": 11250,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/15318-beecham-dr-houston-tx-77068/10565784"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "17969422",
+    "value": 310000,
+    "label": "10332 Longmont Dr 47/3, Houston, TX 77042",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1840,
+      "lot_size": 1267,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/10332-longmont-dr-47-3-houston-tx-77042/10454219"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "82759991",
+    "value": 450000,
+    "label": "2531 Hollow Hook Rd, Houston, TX 77080",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2126,
+      "lot_size": 9165,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2531-hollow-hook-rd-houston-tx-77080/3309147"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "73778611",
+    "value": 270500,
+    "label": "18558 Meadows Way Dr, Houston, TX 77084",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1140,
+      "lot_size": 4095,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/18558-meadows-way-dr-houston-tx-77084/11680986"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "14201802",
+    "value": 299500,
+    "label": "14223 Couturie Forest TRL Trl, Houston, TX 77045",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1732,
+      "lot_size": 4663,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/14223-couturie-forest-trl-houston-tx-77045/15248549"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "75060784",
+    "value": 210000,
+    "label": "7418 Evans St, Houston, TX 77061",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1088,
+      "lot_size": 10800,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7418-evans-st-houston-tx-77061/11592103"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "16913362",
+    "value": 387700,
+    "label": "9822 Heritage Run Ln, Houston, TX 77080",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2119,
+      "lot_size": 1935,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9822-heritage-run-ln-houston-tx-77080/16105762?lid=11185137"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "87587979",
+    "value": 175000,
+    "label": "Parc IV - 3614 Montrose Blvd #505, Houston, TX 77006",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 1,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 733,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3614-montrose-blvd-505-houston-tx-77006/3457370"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "13016424",
+    "value": 280900,
+    "label": "8202 Alpine Bearberry Dr, Houston, TX 77016",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1348,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8202-alpine-bearberry-dr-houston-tx-77016/17081245"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "51920100",
+    "value": 259000,
+    "label": "4546 Hickory Downs Dr, Houston, TX 77084",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1928,
+      "lot_size": 7843,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4546-hickory-downs-dr-houston-tx-77084/3420374"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "44973706",
+    "value": 625000,
+    "label": "4732 Banning Dr, Houston, TX 77027",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2807,
+      "lot_size": 1884,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4732-banning-dr-houston-tx-77027/3706513"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "59997772",
+    "value": 267000,
+    "label": "11811 Fossil Rock Ln, Houston, TX 77034",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1784,
+      "lot_size": 3730,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/11811-fossil-rock-ln-houston-tx-77034/8607640"
+    },
+    "captured_at": "2026-08-22T13:41:14.029Z"
+  },
+  {
+    "id": "35642840",
+    "value": 294900,
+    "label": "6406 Autumn Equinox Dr, Houston, TX 77048",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1260,
+      "lot_size": 4200,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6406-autumn-equinox-dr-houston-tx-77048/17443010"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "5182590",
+    "value": 129999,
+    "label": "5711 Sugar Hill Dr #5, Houston, TX 77057",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 1,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 828,
+      "lot_size": 185534,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5711-sugar-hill-dr-5-houston-tx-77057/9450982"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "34788428",
+    "value": 995000,
+    "label": "3764 Gramercy St, Houston, TX 77025",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 11049,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3764-gramercy-st-houston-tx-77025/9732137"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "33840746",
+    "value": 270000,
+    "label": "9408 Savannah Holly Dr, Houston, TX 77075",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1871,
+      "lot_size": 4500,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9408-savannah-holly-dr-houston-tx-77075/13391533"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "10636424",
+    "value": 925000,
+    "label": "827 Dunleigh Meadows Lane Ln, Houston, TX 77055",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 2,
+      "square_feet": 3645,
+      "lot_size": 2530,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/827-dunleigh-meadows-ln-houston-tx-77055/13361157"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "9118307",
+    "value": 1700000,
+    "label": "9330 Memorial Dr, Houston, TX 77024",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 4,
+      "bathrooms_half": null,
+      "square_feet": 3114,
+      "lot_size": 20700,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9330-memorial-dr-houston-tx-77024/3224940"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "62310000",
+    "value": 749000,
+    "label": "10703 Valley Forge Dr, Houston, TX 77042",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2975,
+      "lot_size": 9000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/10703-valley-forge-dr-houston-tx-77042/3305408"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "90716831",
+    "value": 243900,
+    "label": "4935 Gretna Green Dr, Houston, TX 77084",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1846,
+      "lot_size": 6600,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4935-gretna-green-dr-houston-tx-77084/11315570"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "16720537",
+    "value": 349900,
+    "label": "109 Bryan St B, Houston, TX 77011",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1800,
+      "lot_size": 3893,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/109-bryan-st-b-houston-tx-77011/14850268"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "63990422",
+    "value": 564900,
+    "label": "1715 Wentworth St, Houston, TX 77004",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2373,
+      "lot_size": 2115,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1715-wentworth-st-houston-tx-77004/13388156"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "6174796",
+    "value": 360000,
+    "label": "2907 Little Branch Ct, Houston, TX 77082",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 3306,
+      "lot_size": 9251,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2907-little-branch-ct-houston-tx-77082/3600389"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "70190144",
+    "value": 1900000,
+    "label": "6261 Burgoyne Rd, Houston, TX 77057",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 4,
+      "bathrooms_half": 2,
+      "square_feet": 4431,
+      "lot_size": 8100,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6261-burgoyne-rd-houston-tx-77057/3223391"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "39604705",
+    "value": 520000,
+    "label": "2507 Grey Willow Trl, Houston, TX 77077",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2147,
+      "lot_size": 2475,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2507-grey-willow-trl-houston-tx-77077/13599037"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "88980979",
+    "value": 277500,
+    "label": "17234 Trace Glen Ln, Houston, TX 77083",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1540,
+      "lot_size": 6052,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/17234-trace-glen-ln-houston-tx-77083/9362074"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "60642926",
+    "value": 585000,
+    "label": "1333 Ferguson Way A/B, Houston, TX 77088",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3657,
+      "bathrooms_full": 4,
+      "bathrooms_half": 675,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/0-ferguson-way-houston-tx-77088/16106398"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "93925785",
+    "value": 1585000,
+    "label": "2012 Harvard St, Houston, TX 77008",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3848,
+      "lot_size": 6600,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2012-harvard-st-houston-tx-77008/2972630"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "14742725",
+    "value": 325000,
+    "label": "9226 Macmillan Ln, Houston, TX 77083",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2500,
+      "lot_size": 7879,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9226-macmillan-ln-houston-tx-77083/10177910?lid=11185448"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "53178677",
+    "value": 360000,
+    "label": "5732 Strong Creek Dr, Houston, TX 77084",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 3458,
+      "lot_size": 5500,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5732-strong-creek-dr-houston-tx-77084/3780818"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "43570246",
+    "value": 314900,
+    "label": "6408 Autumn Equinox Dr, Houston, TX 77048",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1506,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6408-autumn-equinox-dr-houston-tx-77048/17443011"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "34490603",
+    "value": 560000,
+    "label": "731 E 39th St A/B, Houston, TX 77022",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2626,
+      "bathrooms_full": 4,
+      "bathrooms_half": 0,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/731-e-39th-st-houston-tx-77022/2973025"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "2755955",
+    "value": 298950,
+    "label": "14963 Eagle Feather Dr, Houston, TX 77090",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2027,
+      "lot_size": 2700,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/14963-eagle-feather-dr-houston-tx-77090/17082241"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "67737080",
+    "value": 369900,
+    "label": "11618 Hillcroft Ave, Houston, TX 77035",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2062,
+      "lot_size": 8870,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/11618-hillcroft-st-houston-tx-77035/3286796"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "95306476",
+    "value": 165000,
+    "label": "8091 El Mundo St #8091, Houston, TX 77054",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1600,
+      "lot_size": 677039,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8091-el-mundo-st-8091-houston-tx-77054/9628647"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "5190388",
+    "value": 289900,
+    "label": "5814 Highland Sky Ln, Houston, TX 77091",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1568,
+      "lot_size": 2135,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5814-highland-sky-ln-houston-tx-77091/16103068"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "57908185",
+    "value": 1425000,
+    "label": "714 E 18th St, Houston, TX 77008",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": null,
+      "square_feet": 3308,
+      "lot_size": 5000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/714-e-18th-st-houston-tx-77008/3083745"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "67559469",
+    "value": 184999,
+    "label": "6010 Woodview Dr, Houston, TX 77396",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 1050,
+      "lot_size": 7200,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6010-woodview-dr-humble-tx-77396/3271063"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "29232204",
+    "value": 139900,
+    "label": "10705 Munn St, Houston, TX 77029",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 851,
+      "lot_size": 5000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/10705-munn-st-houston-tx-77029/3082074"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "22406721",
+    "value": 455548,
+    "label": "2106 Woodcrest Dr, Houston, TX 77018",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1594,
+      "lot_size": 8860,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2106-woodcrest-dr-houston-tx-77018/3165347"
+    },
+    "captured_at": "2026-08-22T14:07:42.088Z"
+  },
+  {
+    "id": "80136881",
+    "value": 569000,
+    "label": "5030 Mallow St A/B, Houston, TX 77033",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2755,
+      "bathrooms_full": 2,
+      "bathrooms_half": 824,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5030-mallow-st-a-b-houston-tx-77033/17654591"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "97896133",
+    "value": 320000,
+    "label": "The Bristol - 3350 McCue Rd #1101, Houston, TX 77056",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1415,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3350-mccue-rd-1101-houston-tx-77056/3558106"
+    },
+    "captured_at": "2026-08-22T13:48:00.643Z"
+  },
+  {
+    "id": "45379360",
+    "value": 1499000,
+    "label": "1408 Tulane St, Houston, TX 77008",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": null,
+      "square_feet": 2977,
+      "lot_size": 6600,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1408-tulane-st-houston-tx-77008/2969380"
+    },
+    "captured_at": "2026-08-22T14:20:32.726Z"
+  },
+  {
+    "id": "29197056",
+    "value": 94000,
+    "label": "4010 Wipprecht St, Houston, TX 77026",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 15000,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4010-wipprecht-st-houston-tx-77026/3128822"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "66282532",
+    "value": 569000,
+    "label": "5030 Mallow St C, Houston, TX 77033",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2755,
+      "lot_size": 2772,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5030-mallow-st-c-houston-tx-77033/17654587"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "91410707",
+    "value": 345853,
+    "label": "15630 Agave Valley Trl, Houston, TX 77090",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2622,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/15630-agave-valley-trl-houston-tx-77090/17440412"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "42280236",
+    "value": 419000,
+    "label": "5606 Carew St, Houston, TX 77096",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1824,
+      "lot_size": 8873,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5606-carew-st-houston-tx-77096/8002602"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "93768473",
+    "value": 257900,
+    "label": "8212 Alpine Bearberry Dr, Houston, TX 77016",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1076,
+      "lot_size": 4852,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8212-alpine-bearberry-dr-houston-tx-77016/17081250"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "23248621",
+    "value": 429000,
+    "label": "1121 W 17th St B, Houston, TX 77008",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": null,
+      "square_feet": 1936,
+      "lot_size": 2178,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1121-w-17th-st-b-houston-tx-77008/10330182?lid=11185672"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "53228136",
+    "value": 305000,
+    "label": "5238 Kylie Springs Ln, Houston, TX 77066",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2479,
+      "lot_size": 10724,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5238-kylie-springs-ln-houston-tx-77066/3690464"
+    },
+    "captured_at": "2026-08-22T13:41:14.029Z"
+  },
+  {
+    "id": "32859937",
+    "value": 219900,
+    "label": "18811 Remington Springs Dr, Houston, TX 77073",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1664,
+      "lot_size": 6450,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/18811-remington-springs-dr-houston-tx-77073/3758800"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "51369405",
+    "value": 365000,
+    "label": "2220 Cortijo Pl, Houston, TX 77091",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2213,
+      "lot_size": 3484,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2220-cortijo-pl-houston-tx-77091/13367510"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "77844459",
+    "value": 739000,
+    "label": "1209 W 22nd St, Houston, TX 77008",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3218,
+      "lot_size": 3675,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1209-w-22nd-st-houston-tx-77008/11770928"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "37493946",
+    "value": 2249500,
+    "label": "1621 Bayram Dr, Houston, TX 77055",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 6,
+      "bathrooms_half": null,
+      "square_feet": 5231,
+      "lot_size": 9450,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1621-bayram-dr-houston-tx-77055/10179401"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "46749545",
+    "value": 259900,
+    "label": "311 Tennessee St, Houston, TX 77029",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1732,
+      "lot_size": 2500,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/311-tennessee-st-houston-tx-77029/2960636"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "90902911",
+    "value": 149900,
+    "label": "14911 Wunderlich Dr #1013, Houston, TX 77069",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1282,
+      "lot_size": 465522,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/14911-wunderlich-dr-1013-houston-tx-77069/11308143"
+    },
+    "captured_at": "2026-08-22T13:48:00.643Z"
+  },
+  {
+    "id": "31109430",
+    "value": 400000,
+    "label": "5723 Kansas St, Houston, TX 77007",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2294,
+      "lot_size": 1530,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5723-kansas-st-houston-tx-77007/8038489"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "61217915",
+    "value": 285000,
+    "label": "7910 Park Hollow Ct, Houston, TX 77095",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1833,
+      "lot_size": 6440,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7910-park-hollow-ct-houston-tx-77095/3584969"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "32851789",
+    "value": 385000,
+    "label": "11614 Vailrun Dr, Houston, TX 77070",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": null,
+      "square_feet": 2345,
+      "lot_size": 7000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/11614-vailrun-dr-houston-tx-77070/7976375"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "87131823",
+    "value": 219990,
+    "label": "320 Harbor St, Houston, TX 77020",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 10000,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/320-harbor-st-houston-tx-77020/17654327"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "67596455",
+    "value": 16000000,
+    "label": "1626 De Soto St, Houston, TX 77091",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 201,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1626-de-soto-st-houston-tx-77091/3080260"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "70728541",
+    "value": 675000,
+    "label": "1126 Thistlemeade Dr, Houston, TX 77094",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3834,
+      "lot_size": 9075,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1126-thistlemeade-dr-houston-tx-77094/3622158"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "10711420",
+    "value": 97000,
+    "label": "1403 Blalock Rd #5, Houston, TX 77055",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1276,
+      "lot_size": 31766,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1403-blalock-rd-5-houston-tx-77055/7929116"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "10192025",
+    "value": 284000,
+    "label": "15711 Sea Liner Dr, Houston, TX 77062",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1688,
+      "lot_size": 7200,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/15711-sea-liner-dr-houston-tx-77062/3321827"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "92571521",
+    "value": 215000,
+    "label": "11447 W Travelers Way Cir, Houston, TX 77065",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1284,
+      "lot_size": 4305,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/11447-w-travelers-way-cir-houston-tx-77065/3552779"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "43716238",
+    "value": 529875,
+    "label": "14707 Sandy Creek Dr, Houston, TX 77070",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3452,
+      "lot_size": 11500,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/14707-sandy-creek-dr-houston-tx-77070/3543278"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "90674968",
+    "value": 1395000,
+    "label": "13926 Perthshire Rd, Houston, TX 77079",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3276,
+      "lot_size": 9920,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/13926-perthshire-rd-houston-tx-77079/8847917"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "72843142",
+    "value": 150000,
+    "label": "7030 Quince St, Houston, TX 77087",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 1108,
+      "lot_size": 5885,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7030-quince-st-houston-tx-77087/11149524"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "24206393",
+    "value": 329900,
+    "label": "2100 Huldy St #4, Houston, TX 77019",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1774,
+      "lot_size": 14762,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2100-huldy-st-4-houston-tx-77019/7904452"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "67158987",
+    "value": 315000,
+    "label": "16542 Crossfield Dr, Houston, TX 77095",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2368,
+      "lot_size": 7899,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/16542-crossfield-dr-houston-tx-77095/9433295"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "82150502",
+    "value": 495000,
+    "label": "515 Caplin St, Houston, TX 77022",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 1684,
+      "lot_size": 5400,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/515-caplin-st-houston-tx-77022/3085397"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "68027945",
+    "value": 257999,
+    "label": "2511 Union Mill Rd, Houston, TX 77067",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1691,
+      "lot_size": 6600,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2511-union-mill-rd-houston-tx-77067/3395865"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "92072495",
+    "value": 220000,
+    "label": "2238 S Piney Point Rd #102, Houston, TX 77063",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1365,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2238-s-piney-point-rd-102-houston-tx-77063/3408994"
+    },
+    "captured_at": "2026-08-22T13:48:00.643Z"
+  },
+  {
+    "id": "43489567",
+    "value": 425000,
+    "label": "8118 Count St, Houston, TX 77028",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2321,
+      "bathrooms_full": 7,
+      "bathrooms_half": 90,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8118-count-st-houston-tx-77028/3188292"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "72690962",
+    "value": 250000,
+    "label": "3720 Bell St, Houston, TX 77003",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5408,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3720-bell-st-houston-tx-77003/8645742"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "14727276",
+    "value": 3399000,
+    "label": "918 Huntington Cv, Houston, TX 77063",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 5,
+      "bathrooms_half": 2,
+      "square_feet": 6746,
+      "lot_size": 108,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/918-huntington-cv-houston-tx-77063/3594011"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "35968179",
+    "value": 119900,
+    "label": "2826 Monticello Dr, Houston, TX 77045",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 1343,
+      "lot_size": 7180,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2826-monticello-dr-houston-tx-77045/8712930"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "6008864",
+    "value": 249990,
+    "label": "4031 Castor St, Houston, TX 77022",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1543,
+      "lot_size": 5000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4031-castor-st-houston-tx-77022/3102398"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "41605821",
+    "value": 1100000,
+    "label": "3426 Pin Oak Shadow Ln, Houston, TX 77059",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 5247,
+      "lot_size": 17160,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3426-pin-oak-shadow-ln-houston-tx-77059/13392571"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "24724225",
+    "value": 259000,
+    "label": "7622 Westbank Ave, Houston, TX 77064",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1632,
+      "lot_size": 6612,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7622-westbank-ave-houston-tx-77064/3438416"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "33645722",
+    "value": 135000,
+    "label": "12033 Bob White Dr, Houston, TX 77035",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1743,
+      "lot_size": 309509,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/12033-bob-white-dr-houston-tx-77035/3590991?lid=11184554"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "80641954",
+    "value": 257900,
+    "label": "8319 Sunberry Shadow Dr, Houston, TX 77016",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1076,
+      "lot_size": 4852,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8319-sunberry-shadow-dr-houston-tx-77016/17081170"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "66959438",
+    "value": 385000,
+    "label": "15402 Ripplestream St, Houston, TX 77068",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2414,
+      "lot_size": 9600,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/15402-ripplestream-st-houston-tx-77068/3370208"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "56897383",
+    "value": 425000,
+    "label": "9606 Bayou Brook St, Houston, TX 77063",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2309,
+      "lot_size": 3514,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9606-bayou-brook-st-houston-tx-77063/3387574"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "15110182",
+    "value": 469900,
+    "label": "1421 E 36th St, Houston, TX 77022",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2270,
+      "lot_size": 4000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1421-e-36th-st-houston-tx-77022/7980077"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "59356049",
+    "value": 215000,
+    "label": "10911 Murr Way, Houston, TX 77048",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1359,
+      "lot_size": 6692,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/10911-murr-way-houston-tx-77048/3305707"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "49512566",
+    "value": 65000,
+    "label": "237 Julia St A, Houston, TX 77022",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2645,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/237-julia-st-a-houston-tx-77022/16106771"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "92117985",
+    "value": 375000,
+    "label": "2817 Palm St, Houston, TX 77004",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 1767,
+      "lot_size": 1600,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2817-palm-houston-tx-77004/14948502"
+    },
+    "captured_at": "2026-08-22T08:55:57.801Z"
+  },
+  {
+    "id": "10808821",
+    "value": 165000,
+    "label": "1129 Niagara St, Houston, TX 77051",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 1125,
+      "lot_size": 11760,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1129-niagara-st-houston-tx-77051/10762726"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "96489390",
+    "value": 1100000,
+    "label": "5734 Sutton Pine Ln, Houston, TX 77059",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 4,
+      "bathrooms_half": 1,
+      "square_feet": 4312,
+      "lot_size": 16669,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5734-sutton-pine-ln-houston-tx-77059/13593841"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "28656412",
+    "value": 115000,
+    "label": "315 Deepgrove Dr, Houston, TX 77037",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1162,
+      "lot_size": 9758,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/315-deepgrove-dr-houston-tx-77037/10460108"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "67055287",
+    "value": 285000,
+    "label": "4108 Russell St, Houston, TX 77026",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 20,
+      "bathrooms_half": null,
+      "square_feet": 1410,
+      "lot_size": 7200,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4108-russell-st-houston-tx-77026/3150539"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "26403352",
+    "value": 749000,
+    "label": "1113 Gross St, Houston, TX 77019",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2647,
+      "lot_size": 2625,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1113-gross-st-houston-tx-77019/11011156"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "63110267",
+    "value": 170000,
+    "label": "7505 Tierra Verde Dr, Houston, TX 77083",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1064,
+      "lot_size": 6057,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7505-tierra-verde-dr-houston-tx-77083/11197678"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "49869127",
+    "value": 370000,
+    "label": "10818 Elmdale Dr, Houston, TX 77070",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3406,
+      "lot_size": 10285,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/10818-elmdale-dr-houston-tx-77070/3348213"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "91258324",
+    "value": 170000,
+    "label": "1134 Canterdale St, Houston, TX 77047",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1049,
+      "lot_size": 6600,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1134-canterdale-st-houston-tx-77047/3315308"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "28613219",
+    "value": 229000,
+    "label": "11711 Memorial Dr #572, Houston, TX 77024",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1286,
+      "lot_size": 350969,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/11711-memorial-dr-572-houston-tx-77024/3491880"
+    },
+    "captured_at": "2026-08-22T13:48:00.643Z"
+  },
+  {
+    "id": "85491385",
+    "value": 2095000,
+    "label": "11730 Denise Dr, Houston, TX 77024",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 8,
+      "bathrooms_full": 6,
+      "bathrooms_half": 2,
+      "square_feet": 6384,
+      "lot_size": 12740,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/11730-denise-dr-houston-tx-77024/10465348?lid=11186764"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "97929768",
+    "value": 699990,
+    "label": "311 Calle Sevilla Pl, Houston, TX 77007",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3221,
+      "lot_size": 1489,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/311-calle-sevilla-pl-houston-tx-77007/3771415"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "22148521",
+    "value": 899000,
+    "label": "2105 Argonne St, Houston, TX 77019",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3319,
+      "lot_size": 1943,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2105-argonne-st-houston-tx-77019/11958720"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "10989826",
+    "value": 899000,
+    "label": "5353 Hidalgo St, Houston, TX 77056",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 3,
+      "square_feet": 3013,
+      "lot_size": 7982,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5353-hidalgo-st-houston-tx-77056/3196048"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "71927693",
+    "value": 1370000,
+    "label": "16 Lana Ln B, Houston, TX 77027",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3364,
+      "lot_size": 4299,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/16-lana-ln-b-houston-tx-77027/3692368"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "63377179",
+    "value": 469000,
+    "label": "1712 Freeman Freeman St, Houston, TX 77009",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2207,
+      "lot_size": 2500,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1712-freeman-freeman-st-houston-tx-77009/17654275"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "57507753",
+    "value": 299990,
+    "label": "12506 Walmgate Ct, Houston, TX 77047",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1511,
+      "lot_size": 5766,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/12506-walmgate-ct-houston-tx-77047/15740992"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "89984017",
+    "value": 369900,
+    "label": "1713 Mary St, Houston, TX 77026",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 1877,
+      "lot_size": 1513,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1713-mary-st-houston-tx-77026/16600217?lid=11186799"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "36498139",
+    "value": 359000,
+    "label": "3411 Stonewall St, Houston, TX 77020",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1969,
+      "lot_size": 2324,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3411-stonewall-st-houston-tx-77020/17305269"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "57871802",
+    "value": 224000,
+    "label": "1605 Cypress Hollow St, Houston, TX 77581",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1242,
+      "lot_size": 7000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1605-cypress-hollow-st-pearland-tx-77581/799043?lid=11185489"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "82053524",
+    "value": 224900,
+    "label": "3446 Cheaney Dr, Houston, TX 77066",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1626,
+      "lot_size": 7150,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3446-cheaney-dr-houston-tx-77066/8697193"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "15464136",
+    "value": 1731500,
+    "label": "4250 Fuqua St, Houston, TX 77048",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 668,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/0-fuqua-houston-tx-77048/2986874"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "3264118",
+    "value": 274999,
+    "label": "16122 Glen Mar Dr, Houston, TX 77082",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1705,
+      "lot_size": 5579,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/16122-glen-mar-dr-houston-tx-77082/3450248"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "97743529",
+    "value": 550000,
+    "label": "4206 Walker St, Houston, TX 77023",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2730,
+      "bathrooms_full": 6,
+      "bathrooms_half": 300,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4206-walker-st-houston-tx-77023/10195727"
+    },
+    "captured_at": "2026-08-22T10:44:35.961Z"
+  },
+  {
+    "id": "57761822",
+    "value": 103000,
+    "label": "1016 Marjorie St, Houston, TX 77088",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 6751,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/0-marjorie-st-houston-tx-77088/3158893"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "38857252",
+    "value": 298900,
+    "label": "15118 Cabots Landing Dr, Houston, TX 77084",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1790,
+      "lot_size": 6300,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/15118-cabots-landing-dr-houston-tx-77084/10564176"
+    },
+    "captured_at": "2026-08-22T13:41:14.029Z"
+  },
+  {
+    "id": "98623882",
+    "value": 90000,
+    "label": "1950 Spenwick Dr #302, Houston, TX 77055",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 930,
+      "lot_size": 258233,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1950-spenwick-dr-302-houston-tx-77055/3618671"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "28769858",
+    "value": 155000,
+    "label": "17018 Woodacre Dr, Houston, TX 77049",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 1353,
+      "lot_size": 5989,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/17018-woodacre-dr-houston-tx-77049/3279511"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "9095603",
+    "value": 165000,
+    "label": "1127 Niagara St, Houston, TX 77051",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 744,
+      "lot_size": 11760,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1127-niagara-st-houston-tx-77051/3121282"
+    },
+    "captured_at": "2026-08-22T13:48:00.643Z"
+  },
+  {
+    "id": "11991676",
+    "value": 170000,
+    "label": "5941 South Loop E #705, Houston, TX 77033",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1030,
+      "lot_size": 234007,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5941-south-loop-e-705-houston-tx-77033/8584705"
+    },
+    "captured_at": "2026-08-22T10:44:35.961Z"
+  },
+  {
+    "id": "97013234",
+    "value": 85000,
+    "label": "7222 Bywood St, Houston, TX 77028",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 1050,
+      "lot_size": 7800,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7222-bywood-st-houston-tx-77028/10994279"
+    },
+    "captured_at": "2026-08-22T13:48:00.644Z"
+  },
+  {
+    "id": "96741643",
+    "value": 105000,
+    "label": "8055 Cambridge St #71, Houston, TX 77054",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 776,
+      "lot_size": 169569,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8055-cambridge-st-71-houston-tx-77054/9359502"
+    },
+    "captured_at": "2026-08-22T10:44:35.961Z"
+  },
+  {
+    "id": "85760656",
+    "value": 287900,
+    "label": "12611 Silverlight Ct, Houston, TX 77014",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2288,
+      "lot_size": 5522,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/12611-silverlight-ct-houston-tx-77014/14372058"
+    },
+    "captured_at": "2026-08-22T13:41:14.029Z"
+  },
+  {
+    "id": "77301686",
+    "value": 1950000,
+    "label": "2014 Park St, Houston, TX 77019",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 4496,
+      "lot_size": 4322,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2014-park-st-houston-tx-77019/3082478"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "46920097",
+    "value": 239990,
+    "label": "13030 Knollcrest St, Houston, TX 77015",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1725,
+      "lot_size": 9750,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/13030-knollcrest-st-houston-tx-77015/3180996"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "34251808",
+    "value": 160000,
+    "label": "830 Threadneedle St #240, Houston, TX 77079",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1396,
+      "lot_size": 184904,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/830-threadneedle-st-240-houston-tx-77079/3523363"
+    },
+    "captured_at": "2026-08-22T13:48:00.643Z"
+  },
+  {
+    "id": "44420535",
+    "value": 495000,
+    "label": "314 Gale St, Houston, TX 77009",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1702,
+      "lot_size": 6175,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/314-gale-st-houston-tx-77009/3134669"
+    },
+    "captured_at": "2026-08-22T13:48:00.643Z"
+  },
+  {
+    "id": "61411819",
+    "value": 155000,
+    "label": "6905 Greenyard Dr, Houston, TX 77086",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1554,
+      "lot_size": 3300,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6905-greenyard-dr-houston-tx-77086/3489156"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "37879205",
+    "value": 189000,
+    "label": "1412 Orchid St, Houston, TX 77017",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1726,
+      "lot_size": 10951,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1412-orchid-st-houston-tx-77017/3104671"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "74858148",
+    "value": 469900,
+    "label": "1423 E 36th St, Houston, TX 77022",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2270,
+      "lot_size": 4000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1423-e-36th-st-houston-tx-77022/3095751"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "4347076",
+    "value": 235000,
+    "label": "7542 Bywood St, Houston, TX 77028",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 7670,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7542-bywood-st-houston-tx-77028/3214354"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "3503919",
+    "value": 385000,
+    "label": "3501 Sarah St, Houston, TX 77026",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3038,
+      "bathrooms_full": 10,
+      "bathrooms_half": 0,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3501-sarah-st-houston-tx-77026/9658438"
+    },
+    "captured_at": "2026-08-22T13:41:14.029Z"
+  },
+  {
+    "id": "77527270",
+    "value": 222900,
+    "label": "9319 Belle Park Dr, Houston, TX 77099",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1652,
+      "lot_size": 5500,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9319-belle-park-dr-houston-tx-77099/3455180"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "59414812",
+    "value": 599000,
+    "label": "4120 Driscoll St, Houston, TX 77098",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 4,
+      "bathrooms_half": 1,
+      "square_feet": 2854,
+      "lot_size": 1921,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4120-driscoll-st-houston-tx-77098/13066112"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "13978192",
+    "value": 560000,
+    "label": "612 E 20th St B, Houston, TX 77008",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2363,
+      "lot_size": 1892,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/612-e-20th-st-b-houston-tx-77008/13599833"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "41873027",
+    "value": 1395000,
+    "label": "2127 Thicket Ridge Ln, Houston, TX 77077",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 4,
+      "bathrooms_half": 1,
+      "square_feet": 4206,
+      "lot_size": 9382,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2127-thicket-ridge-ln-houston-tx-77077/10008433"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "72748949",
+    "value": 465000,
+    "label": "7714 Heron Lakes Dr, Houston, TX 77064",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": null,
+      "square_feet": 3482,
+      "lot_size": 7150,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7714-heron-lakes-dr-houston-tx-77064/3642009"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "19844062",
+    "value": 620000,
+    "label": "14830 Tumbling Falls Ct, Houston, TX 77062",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3160,
+      "lot_size": 9635,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/14830-tumbling-falls-ct-houston-tx-77062/3580670"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "26524905",
+    "value": 390000,
+    "label": "6219 Longview St, Houston, TX 77020",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1777,
+      "lot_size": 5200,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6219-longview-st-houston-tx-77020/2963575"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "78048491",
+    "value": 119500,
+    "label": "5639 W Bellfort Ave, Houston, TX 77035",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 10578,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5639-w-bellfort-ave-houston-tx-77035/3278154"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "52278357",
+    "value": 335000,
+    "label": "5519 Arncliffe Dr, Houston, TX 77088",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2405,
+      "lot_size": 10140,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5519-arncliffe-dr-houston-tx-77088/3356544"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "52281918",
+    "value": 239000,
+    "label": "7311 Roseshine Dr, Houston, TX 77049",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1457,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7311-roseshine-dr-houston-tx-77049/15559653?lid=11144101"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "10094974",
+    "value": 415000,
+    "label": "5706 Cornish St C, Houston, TX 77007",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2480,
+      "lot_size": 1500,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5706-cornish-st-c-houston-tx-77007/11864377"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "80018505",
+    "value": 1350000,
+    "label": "4111 Sunset Blvd, Houston, TX 77005",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2730,
+      "lot_size": 5000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4111-sunset-blvd-houston-tx-77005/10188183"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "40135990",
+    "value": 397000,
+    "label": "9522 Winsome Ln, Houston, TX 77063",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1620,
+      "lot_size": 8510,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9522-winsome-ln-houston-tx-77063/11590319"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "12015007",
+    "value": 175000,
+    "label": "4619 Pinebrook Ln, Houston, TX 77053",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1344,
+      "lot_size": 7590,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4619-pinebrook-ln-houston-tx-77053/3299081"
+    },
+    "captured_at": "2026-08-22T09:36:15.278Z"
+  },
+  {
+    "id": "78889830",
+    "value": 329900,
+    "label": "13519 Smith Lake Ln, Houston, TX 77044",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2496,
+      "lot_size": 5539,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/13519-smith-lake-ln-houston-tx-77044/3811901"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "91553642",
+    "value": 361278,
+    "label": "9111 Tepee Trl, Houston, TX 77064",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2427,
+      "lot_size": 9775,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9111-tepee-trl-houston-tx-77064/11479640"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "93206867",
+    "value": 144900,
+    "label": "12190 Beamer Rd, Houston, TX 77089",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1318,
+      "lot_size": 1662,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/12190-beamer-rd-houston-tx-77089/3370646"
+    },
+    "captured_at": "2026-08-22T08:55:57.801Z"
+  },
+  {
+    "id": "14530242",
+    "value": 274900,
+    "label": "6429 Autumn Equinox Dr, Houston, TX 77048",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1076,
+      "lot_size": 4318,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6429-autumn-equinox-dr-houston-tx-77048/17244191"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "35244620",
+    "value": 99000,
+    "label": "260 El Dorado Blvd #2210, Houston, TX 77598",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 1,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 964,
+      "lot_size": 582436,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/260-el-dorado-blvd-2210-webster-tx-77598/3503640"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "52441355",
+    "value": 305000,
+    "label": "2509 Ruth St, Houston, TX 77004",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 1900,
+      "lot_size": 5250,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2509-ruth-st-houston-tx-77004/11687250"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "4325939",
+    "value": 75000,
+    "label": "610 Cage St, Houston, TX 77020",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 1792,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/610-cage-st-houston-tx-77020/13598199"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "70813804",
+    "value": 275000,
+    "label": "15023 Margeson St, Houston, TX 77084",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1898,
+      "lot_size": 7700,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/15023-margeson-st-houston-tx-77084/3425361"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "85591440",
+    "value": 635000,
+    "label": "3324 Francis Ct A and B, Houston, TX 77004",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3200,
+      "bathrooms_full": 4,
+      "bathrooms_half": 320,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3324-francis-ct-houston-tx-77004/3074681"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "79304500",
+    "value": 200000,
+    "label": "1998 Augusta Dr, Houston, TX 77057",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1376,
+      "lot_size": 1760,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1998-augusta-dr-houston-tx-77057/3418697"
+    },
+    "captured_at": "2026-08-22T13:48:00.643Z"
+  },
+  {
+    "id": "14750381",
+    "value": 245500,
+    "label": "10911 Sageleaf Ln, Houston, TX 77089",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1748,
+      "lot_size": 7150,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/10911-sageleaf-ln-houston-tx-77089/3316728"
+    },
+    "captured_at": "2026-08-22T09:36:15.278Z"
+  },
+  {
+    "id": "58997262",
+    "value": 220000,
+    "label": "13406 Wells River Drive, Houston, TX 77041",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1520,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/13406-wells-river-dr-houston-tx-77041/3511160"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "11757247",
+    "value": 269999,
+    "label": "1806 Legacy Hills Dr, Houston, TX 77067",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1156,
+      "lot_size": 4680,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1806-legacy-hills-houston-tx-77067/16695928"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "40046141",
+    "value": 250000,
+    "label": "1014 Masters Way, Houston, TX 77339",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1994,
+      "lot_size": 20800,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1014-masters-way-kingwood-tx-77339/8001356"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "12942312",
+    "value": 1250000,
+    "label": "601 E 21st St, Houston, TX 77008",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2560,
+      "lot_size": 4625,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/601-e-21st-st-houston-tx-77008/8889271"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "94047627",
+    "value": 324900,
+    "label": "6842 Queensclub Dr, Houston, TX 77069",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1983,
+      "lot_size": 3487,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6842-queensclub-dr-houston-tx-77069/3542998"
+    },
+    "captured_at": "2026-08-22T13:48:00.644Z"
+  },
+  {
+    "id": "27840693",
+    "value": 339000,
+    "label": "1938 Laverne St, Houston, TX 77080",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": null,
+      "square_feet": 1869,
+      "lot_size": 2028,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1938-laverne-st-houston-tx-77080/16488672"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "47910644",
+    "value": 1018000,
+    "label": "13607 Starlight Harbour Ct, Houston, TX 77077",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3867,
+      "lot_size": 9033,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/13607-starlight-harbour-ct-houston-tx-77077/11773228"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "33559883",
+    "value": 195000,
+    "label": "16735 Pine Castle Dr, Houston, TX 77095",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1252,
+      "lot_size": 3220,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/16735-pine-castle-dr-houston-tx-77095/10435660"
+    },
+    "captured_at": "2026-08-22T13:48:00.643Z"
+  },
+  {
+    "id": "74125626",
+    "value": 97000,
+    "label": "1403 Blalock Rd #11, Houston, TX 77055",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1120,
+      "lot_size": 31766,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1403-blalock-rd-11-houston-tx-77055/3323040"
+    },
+    "captured_at": "2026-08-22T09:36:15.278Z"
+  },
+  {
+    "id": "25818360",
+    "value": 1275000,
+    "label": "6434 Pineshade Ln, Houston, TX 77008",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": null,
+      "square_feet": 3268,
+      "lot_size": 10400,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6434-pineshade-ln-houston-tx-77008/3225469"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "12186363",
+    "value": 869900,
+    "label": "3122 Rosemary Park Lane, Houston, TX 77082",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 4,
+      "bathrooms_half": 1,
+      "square_feet": 3753,
+      "lot_size": 9000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3122-rosemary-park-ln-houston-tx-77082/9348581"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "70371405",
+    "value": 209900,
+    "label": "14339 Foxford Way, Houston, TX 77015",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1360,
+      "lot_size": 7728,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/14339-foxford-way-houston-tx-77015/3329112"
+    },
+    "captured_at": "2026-08-22T08:55:57.801Z"
+  },
+  {
+    "id": "27713169",
+    "value": 849000,
+    "label": "807 Pinesap Dr, Houston, TX 77079",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2895,
+      "lot_size": 8510,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/807-pinesap-dr-houston-tx-77079/3320035"
+    },
+    "captured_at": "2026-08-22T13:41:14.029Z"
+  },
+  {
+    "id": "49278055",
+    "value": 256000,
+    "label": "2211 Naomi St, Houston, TX 77054",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1430,
+      "lot_size": 1788,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2211-naomi-st-houston-tx-77054/7892515"
+    },
+    "captured_at": "2026-08-22T09:36:15.278Z"
+  },
+  {
+    "id": "93974009",
+    "value": 180000,
+    "label": "2931 Parkwood Manor Dr, Houston, TX 77339",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1456,
+      "lot_size": 7560,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2931-parkwood-manor-dr-humble-tx-77339/3488204"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "96300797",
+    "value": 388000,
+    "label": "5527 Cuerta St, Houston, TX 77023",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2035,
+      "lot_size": 3374,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5527-cuerta-st-houston-tx-77023/13709199?lid=11183688"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "93170338",
+    "value": 345900,
+    "label": "14922 Eagle Feather Dr, Houston, TX 77090",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2520,
+      "lot_size": 2700,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/0-eagle-feather-dr-houston-tx-77090/17082283"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "65967011",
+    "value": 349900,
+    "label": "19034 Canyon River Ln, Houston, TX 77084",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2559,
+      "lot_size": 10683,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/19034-canyon-river-ln-houston-tx-77084/9434734"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "26894675",
+    "value": 450000,
+    "label": "5107 Poinciana Dr, Houston, TX 77092",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1544,
+      "lot_size": 8930,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5107-poinciana-dr-houston-tx-77092/3248569"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "86513976",
+    "value": 195000,
+    "label": "14322 Fairbuff Ln, Houston, TX 77014",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1683,
+      "lot_size": 4136,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/14322-fairbuff-ln-houston-tx-77014/7874765"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "11923722",
+    "value": 689900,
+    "label": "747 W Rittenhouse Rd, Houston, TX 77091",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 164,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/747-w-rittenhouse-rd-houston-tx-77091/11131775?lid=11185481"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "26179668",
+    "value": 125000,
+    "label": "5305 Kashmere St, Houston, TX 77026",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 837,
+      "lot_size": 11280,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5305-kashmere-st-houston-tx-77026/3130805"
+    },
+    "captured_at": "2026-08-22T13:41:14.029Z"
+  },
+  {
+    "id": "42931268",
+    "value": 250000,
+    "label": "2631 Steelhead Dr, Houston, TX 77045",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1378,
+      "lot_size": 5400,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2631-steelhead-dr-houston-tx-77045/10136283"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "88538796",
+    "value": 299000,
+    "label": "5938 Foresthaven Dr, Houston, TX 77066",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2736,
+      "lot_size": 9600,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5938-foresthaven-dr-houston-tx-77066/11776370"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "45766887",
+    "value": 595000,
+    "label": "1711 W 13th St, Houston, TX 77008",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2525,
+      "lot_size": 3060,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1711-w-13th-st-houston-tx-77008/3752764"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "57724487",
+    "value": 119900,
+    "label": "3600 Jeanetta St #604, Houston, TX 77063",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1036,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3600-jeanetta-st-604-houston-tx-77063/3528961"
+    },
+    "captured_at": "2026-08-22T10:44:35.961Z"
+  },
+  {
+    "id": "60233876",
+    "value": 165000,
+    "label": "10215 Windriver Dr, Houston, TX 77070",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1452,
+      "lot_size": 8165,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/10215-windriver-dr-houston-tx-77070/8837147"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "37528074",
+    "value": 275000,
+    "label": "8723 Summerset Meadow Ct, Houston, TX 77075",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": null,
+      "square_feet": 2088,
+      "lot_size": 4950,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8723-summerset-meadow-ct-houston-tx-77075/3799652"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "70045228",
+    "value": 275000,
+    "label": "3622 Hill Springs Dr, Houston, TX 77345",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1853,
+      "lot_size": 8848,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3622-hill-springs-dr-kingwood-tx-77345/3441554"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "81267256",
+    "value": 838000,
+    "label": "0 Jones Rd, Houston, TX 77065",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 275,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/0-jones-rd-houston-tx-77065/16101247"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "63812224",
+    "value": 365900,
+    "label": "6425 Autumn Equinox Dr, Houston, TX 77048",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2316,
+      "lot_size": 4318,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6425-autumn-equinox-dr-houston-tx-77048/17240597"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "19800638",
+    "value": 4360000,
+    "label": "728 Crestbend Dr, Houston, TX 77042",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 5,
+      "bathrooms_half": 1,
+      "square_feet": 7116,
+      "lot_size": 3,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/728-crestbend-dr-houston-tx-77042/3279451"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "74179772",
+    "value": 299900,
+    "label": "9742 Kingsville Park Dr, Houston, TX 77083",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2526,
+      "lot_size": 4950,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9742-kingsville-park-dr-houston-tx-77083/3651724"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "10682185",
+    "value": 350000,
+    "label": "5342 Lawn Arbor Dr, Houston, TX 77066",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2188,
+      "lot_size": 13090,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5342-lawn-arbor-dr-houston-tx-77066/8623428"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "51714023",
+    "value": 1650000,
+    "label": "1120 Woodland St, Houston, TX 77009",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 4,
+      "bathrooms_half": null,
+      "square_feet": 3162,
+      "lot_size": 5000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1120-woodland-st-houston-tx-77009/3110924"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "50449089",
+    "value": 95000,
+    "label": "7236 S Hall St, Houston, TX 77028",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 816,
+      "lot_size": 8443,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7236-s-hall-st-houston-tx-77028/3170507"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "19916792",
+    "value": 494888,
+    "label": "10926 Ivyridge Rd B, Houston, TX 77043",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2231,
+      "lot_size": 2237,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/10926-ivyridge-rd-b-houston-tx-77043/17630077"
+    },
+    "captured_at": "2026-08-22T09:36:15.278Z"
+  },
+  {
+    "id": "68029007",
+    "value": 2250000,
+    "label": "3903 Purdue St, Houston, TX 77005",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 4,
+      "bathrooms_half": 1,
+      "square_feet": 4540,
+      "lot_size": 7370,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3903-purdue-st-houston-tx-77005/10585469"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "3018630",
+    "value": 280000,
+    "label": "2814 Waypark Dr, Houston, TX 77082",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2078,
+      "lot_size": 5000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2814-waypark-dr-houston-tx-77082/3447701"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "15220642",
+    "value": 399000,
+    "label": "2824 Dalton St, Houston, TX 77017",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3120,
+      "bathrooms_full": 5,
+      "bathrooms_half": 887,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2824-dalton-st-houston-tx-77017/2989899"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "15856439",
+    "value": 299900,
+    "label": "6411 Winter Elm St, Houston, TX 77048",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1571,
+      "lot_size": 4200,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6411-winter-elm-st-houston-tx-77048/17217675"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "23061031",
+    "value": 330000,
+    "label": "15178 Diana Ln, Houston, TX 77062",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2347,
+      "lot_size": 9869,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/15178-diana-ln-houston-tx-77062/10030467"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "37353827",
+    "value": 285900,
+    "label": "8302 Sunberry Shadow Dr, Houston, TX 77016",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1506,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8302-sunberry-shadow-dr-houston-tx-77016/17081190"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "57290505",
+    "value": 69900,
+    "label": "10211 Sugar Branch Dr #353, Houston, TX 77036",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 1,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 784,
+      "lot_size": 146360,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/10211-sugar-branch-dr-353-houston-tx-77036/3523047"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "52072943",
+    "value": 489900,
+    "label": "334 E 31st St, Houston, TX 77018",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2283,
+      "lot_size": 3000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/334-e-31st-st-houston-tx-77018/17654277"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "95525282",
+    "value": 450000,
+    "label": "5706 S Acres Dr, Houston, TX 77048",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5706-s-acres-dr-houston-tx-77048/3105917"
+    },
+    "captured_at": "2026-08-22T13:48:00.643Z"
+  },
+  {
+    "id": "85301118",
+    "value": 360000,
+    "label": "9946 Storehouse Dr, Houston, TX 77080",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1700,
+      "lot_size": 1894,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9946-storehouse-dr-houston-tx-77080/16303706"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "40432393",
+    "value": 97000,
+    "label": "1403 Blalock Rd #14, Houston, TX 77055",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1276,
+      "lot_size": 31766,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1403-blalock-rd-14-houston-tx-77055/3322702"
+    },
+    "captured_at": "2026-08-22T09:36:15.278Z"
+  },
+  {
+    "id": "45124801",
+    "value": 965000,
+    "label": "2308 Mcclendon St, Houston, TX 77030",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2448,
+      "bathrooms_full": 6,
+      "bathrooms_half": 325,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2308-mcclendon-st-houston-tx-77030/14210205"
+    },
+    "captured_at": "2026-08-22T13:41:14.029Z"
+  },
+  {
+    "id": "74601043",
+    "value": 539000,
+    "label": "13815 Lakewood Crossing Blvd, Houston, TX 77070",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3336,
+      "lot_size": 19700,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/13815-lakewood-crossing-blvd-houston-tx-77070/3618170"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "37630433",
+    "value": 259300,
+    "label": "11918 Stroud Dr, Houston, TX 77072",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1556,
+      "lot_size": 6993,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/11918-stroud-dr-houston-tx-77072/3328074"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "39865272",
+    "value": 440000,
+    "label": "1506 Grayson Oaks Pl, Houston, TX 77043",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2288,
+      "lot_size": 3071,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1506-grayson-oaks-pl-houston-tx-77043/13605970"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "89220877",
+    "value": 1650000,
+    "label": "1714 Lamonte Ln, Houston, TX 77018",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 5,
+      "bathrooms_half": null,
+      "square_feet": 4346,
+      "lot_size": 7200,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1714-lamonte-ln-houston-tx-77018/3163823"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "60294978",
+    "value": 349000,
+    "label": "5431 Crown Colony, Houston, TX 77069",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3526,
+      "lot_size": 10800,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5431-crown-colony-houston-tx-77069/3383528"
+    },
+    "captured_at": "2026-08-22T13:41:14.029Z"
+  },
+  {
+    "id": "97906362",
+    "value": 525000,
+    "label": "1814 Antigua Ln, Houston, TX 77058",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": null,
+      "square_feet": 2640,
+      "lot_size": 10800,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1814-antigua-ln-houston-tx-77058/3323317"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "54318126",
+    "value": 275000,
+    "label": "15330 Bratten Ln, Houston, TX 77598",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1675,
+      "lot_size": 8712,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/15330-bratten-ln-webster-tx-77598/3444576"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "66422454",
+    "value": 379000,
+    "label": "11102 Oak Mesa Ct, Houston, TX 77070",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2680,
+      "lot_size": 7623,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/11102-oak-mesa-ct-houston-tx-77070/3625266"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "4668881",
+    "value": 610000,
+    "label": "5302 San Juan St A/B, Houston, TX 77020",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3210,
+      "bathrooms_full": 5,
+      "bathrooms_half": 0,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5302-san-juan-st-houston-tx-77020/9732136"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "12375535",
+    "value": 165000,
+    "label": "5015 Bricker St, Houston, TX 77033",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1656,
+      "lot_size": 9542,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5015-bricker-st-houston-tx-77033/2993171"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "28129019",
+    "value": 260000,
+    "label": "3600 Montrose Blvd #501, Houston, TX 77006",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 1,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1040,
+      "lot_size": 67795,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3600-montrose-blvd-501-houston-tx-77006/3457612"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "10835919",
+    "value": 595000,
+    "label": "16107 Cottage Timbers Ct, Houston, TX 77044",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3500,
+      "lot_size": 10315,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/16107-cottage-timbers-ct-houston-tx-77044/3797839"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "22029906",
+    "value": 110000,
+    "label": "2800 Jeanetta St #1702, Houston, TX 77063",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 923,
+      "lot_size": 249442,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2800-jeanetta-st-1702-houston-tx-77063/3475898?lid=11184426"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "36656624",
+    "value": 165000,
+    "label": "5113 Hirsch Rd, Houston, TX 77026",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1555,
+      "lot_size": 10205,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5113-hirsch-rd-houston-tx-77026/3135706"
+    },
+    "captured_at": "2026-08-22T13:48:00.642Z"
+  },
+  {
+    "id": "68951489",
+    "value": 349000,
+    "label": "318 Mcalpine St, Houston, TX 77003",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2166,
+      "lot_size": 1724,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/318-mcalpine-st-houston-tx-77003/3757589"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "6390892",
+    "value": 236000,
+    "label": "2154 Oak Shores Dr, Houston, TX 77339",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1814,
+      "lot_size": 8954,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2154-oak-shores-dr-humble-tx-77339/3394516"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "25437808",
+    "value": 490000,
+    "label": "6416 Sidney St, Houston, TX 77021",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2315,
+      "lot_size": 3333,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6416-sidney-st-houston-tx-77021/17452706"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "17895909",
+    "value": 359000,
+    "label": "The Woodway - 5001 Woodway drive Dr #1806, Houston, TX 77056",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 1,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 1080,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5001-woodway-dr-1806-houston-tx-77056/11114324"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "33298844",
+    "value": 272950,
+    "label": "10434 Early Square Ct, Houston, TX 77070",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1826,
+      "lot_size": 6165,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/10434-early-square-ct-houston-tx-77070/10718832"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "44928609",
+    "value": 865000,
+    "label": "14022 BARNHART Blvd, Houston, TX 77077",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3707,
+      "lot_size": 9760,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/14022-barnhart-blvd-houston-tx-77077/3612973"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "71937295",
+    "value": 749000,
+    "label": "5222 Birdwood Rd, Houston, TX 77096",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3427,
+      "lot_size": 8910,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5222-birdwood-rd-houston-tx-77096/8004910"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "28902842",
+    "value": 315000,
+    "label": "7302 Treewater Dr, Houston, TX 77072",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2798,
+      "lot_size": 6300,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7302-treewater-dr-houston-tx-77072/3439591"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "59811240",
+    "value": 699000,
+    "label": "1139 W Gardner St, Houston, TX 77009",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1250,
+      "lot_size": 5000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1139-w-gardner-st-houston-tx-77009/11872840"
+    },
+    "captured_at": "2026-08-22T13:48:00.643Z"
+  },
+  {
+    "id": "97163339",
+    "value": 333000,
+    "label": "9 W Oaks Dr, Houston, TX 77058",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2319,
+      "lot_size": 3320,
+      "property_type": "Townhouse/Condo - Townhouse",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9-w-oaks-dr-houston-tx-77058/15170656"
+    },
+    "captured_at": "2026-08-22T14:07:42.090Z"
+  },
+  {
+    "id": "78627127",
+    "value": 255500,
+    "label": "7802 Alegria Dr, Houston, TX 77083",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1579,
+      "lot_size": 6262,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/7802-alegria-dr-houston-tx-77083/2466609"
+    },
+    "captured_at": "2026-08-22T14:07:42.089Z"
+  },
+  {
+    "id": "94593942",
+    "value": 429000,
+    "label": "8911 Lawncliff Ln, Houston, TX 77040",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 3334,
+      "lot_size": 5250,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8911-lawncliff-ln-houston-tx-77040/10562966"
+    },
+    "captured_at": "2026-08-22T13:41:14.028Z"
+  },
+  {
+    "id": "69266229",
+    "value": 275000,
+    "label": "11763 Cliveden Dr, Houston, TX 77066",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 4,
+      "bathrooms_half": 1,
+      "square_feet": 2435,
+      "lot_size": 11237,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/11763-cliveden-dr-houston-tx-77066/3527688"
+    },
+    "captured_at": "2026-08-22T13:41:14.029Z"
+  },
+  {
+    "id": "51608254",
+    "value": 899000,
+    "label": "1608 Nevada St C, Houston, TX 77006",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 4,
+      "bathrooms_half": 1,
+      "square_feet": 3416,
+      "lot_size": 1937,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1608-nevada-st-c-houston-tx-77006/13391905"
+    },
+    "captured_at": "2026-08-22T13:41:14.029Z"
+  },
+  {
+    "id": "22724433",
+    "value": 140000,
+    "label": "11901 Bob White Dr 16-842, Houston, TX 77035",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1252,
+      "lot_size": 444442,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/11901-bob-white-dr-16-842-houston-tx-77035/11680177"
+    },
+    "captured_at": "2026-08-22T14:20:32.727Z"
+  },
+  {
+    "id": "10656807",
+    "value": 2245000,
+    "label": "1525 Ronson Rd, Houston, TX 77055",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 6,
+      "bathrooms_full": 5,
+      "bathrooms_half": 1,
+      "square_feet": 5276,
+      "lot_size": 8750,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1525-ronson-rd-houston-tx-77055/3215453"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "13864921",
+    "value": 189990,
+    "label": "1017 Wall St, Houston, TX 77088",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 15600,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1017-wall-st-houston-tx-77088/2966224"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "49197041",
+    "value": 279900,
+    "label": "1914 Courtney Lane Dr, Houston, TX 77042",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1564,
+      "lot_size": 3289,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1914-courtney-lane-dr-houston-tx-77042/3381813"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "85664514",
+    "value": 75000,
+    "label": "2100 S Wilcrest Dr S #121, Houston, TX 77042",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 1,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 780,
+      "lot_size": 106093,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2100-wilcrest-dr-121-houston-tx-77042/9693325?lid=11187490"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "98541484",
+    "value": 90000,
+    "label": "4421 Leffingwell St, Houston, TX 77026",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": null,
+      "square_feet": 1428,
+      "lot_size": 12375,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4421-leffingwell-st-houston-tx-77026/3129276"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "66419872",
+    "value": 349900,
+    "label": "6407 Goforth St, Houston, TX 77021",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1757,
+      "lot_size": 3559,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/0-goforth-st-houston-tx-77021/16588463"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "66552205",
+    "value": 624900,
+    "label": "3502 Rosedale St, Houston, TX 77004",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3098,
+      "bathrooms_full": 8,
+      "bathrooms_half": 216,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3502-rosedale-st-houston-tx-77004/15071659"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "90908327",
+    "value": 364000,
+    "label": "4518 Newberry St A-B, Houston, TX 77051",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 1800,
+      "bathrooms_full": 5,
+      "bathrooms_half": 250,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4518-newberry-st-a-b-houston-tx-77051/17654698"
+    },
+    "captured_at": "2026-08-22T19:26:59.490Z"
+  },
+  {
+    "id": "97009920",
+    "value": 329000,
+    "label": "16427 Hickory Knoll Dr, Houston, TX 77059",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1984,
+      "lot_size": 7750,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/16427-hickory-knoll-dr-houston-tx-77059/3367396"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "52723022",
+    "value": 475000,
+    "label": "2706 Blue Wind Ct, Houston, TX 77084",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3180,
+      "lot_size": 9228,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2706-blue-wind-ct-houston-tx-77084/3611798"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "53573117",
+    "value": 1095000,
+    "label": "6014 Matthew Oaks Pl, Houston, TX 77007",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 4,
+      "bathrooms_half": 1,
+      "square_feet": 3983,
+      "lot_size": 2942,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6014-matthew-oaks-pl-houston-tx-77007/13773879"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "3508990",
+    "value": 550000,
+    "label": "4418 Pine Blossom Trl, Houston, TX 77059",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3501,
+      "lot_size": 9104,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4418-pine-blossom-trl-houston-tx-77059/3626306"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "62775176",
+    "value": 290000,
+    "label": "5602 Society Ln, Houston, TX 77084",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2293,
+      "lot_size": 5776,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5602-society-ln-houston-tx-77084/3573293"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "92712870",
+    "value": 599999,
+    "label": "10934 Keystone Fairway Dr, Houston, TX 77095",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 3330,
+      "lot_size": 9866,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/10934-keystone-fairway-dr-houston-tx-77095/3642058"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "21059853",
+    "value": 350000,
+    "label": "6071 Cebra St, Houston, TX 77091",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1874,
+      "lot_size": 2018,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6071-de-soto-st-houston-tx-77091/17083457"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "62525461",
+    "value": 175000,
+    "label": "2100 Tanglewilde St #141, Houston, TX 77063",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1228,
+      "lot_size": 526723,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2100-tanglewilde-st-141-houston-tx-77063/3477239"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "7234023",
+    "value": 325000,
+    "label": "2906 Evella St, Houston, TX 77026",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1128,
+      "lot_size": 8364,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2906-evella-st-houston-tx-77026/11591855"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "14885723",
+    "value": 689900,
+    "label": "5315 Lambeth Riverside Dr, Houston, TX 77091",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2880,
+      "lot_size": 2339,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/5315-lambeth-riverside-dr-houston-tx-77091/17350141"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "86813065",
+    "value": 160000,
+    "label": "3809 N Braeswood Blvd #14, Houston, TX 77025",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 2,
+      "bathrooms_full": 1,
+      "bathrooms_half": 1,
+      "square_feet": 1216,
+      "lot_size": 40970,
+      "property_type": "Townhouse/Condo - Condominium",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3809-n-braeswood-blvd-14-houston-tx-77025/10030354"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "19355101",
+    "value": 204999,
+    "label": "8323 Blacksmith Dr, Houston, TX 77064",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1200,
+      "lot_size": 7475,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8323-blacksmith-dr-houston-tx-77064/7895885"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "16602992",
+    "value": 349999,
+    "label": "14918 Silver Sands St, Houston, TX 77095",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2608,
+      "lot_size": 7590,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/14918-silver-sands-st-houston-tx-77095/8485909"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "93903104",
+    "value": 349000,
+    "label": "11314 Hillcroft Ave, Houston, TX 77035",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2045,
+      "lot_size": 10725,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/11314-hillcroft-st-houston-tx-77035/10365241"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "84699733",
+    "value": 229000,
+    "label": "16318 Royal Mile Ln, Houston, TX 77084",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1689,
+      "lot_size": 7150,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/16318-royal-mile-ln-houston-tx-77084/3370640"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "69885751",
+    "value": 339000,
+    "label": "14819 Knightsway Dr, Houston, TX 77083",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2277,
+      "lot_size": 8108,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/14819-knightsway-dr-houston-tx-77083/2476457?lid=11187741"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "45773508",
+    "value": 299900,
+    "label": "3810 Rawley St, Houston, TX 77020",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 1632,
+      "bathrooms_full": 11,
+      "bathrooms_half": 0,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3810-rawley-st-houston-tx-77020/2950703"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "46141227",
+    "value": 381000,
+    "label": "2723 Kimbleton Ct, Houston, TX 77082",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 2316,
+      "lot_size": 5797,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2723-kimbleton-ct-houston-tx-77082/11113354"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "55531809",
+    "value": 400000,
+    "label": "18206 Widcombe Dr, Houston, TX 77084",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2488,
+      "lot_size": 8975,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/18206-widcombe-dr-houston-tx-77084/3443500"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "30801778",
+    "value": 319000,
+    "label": "4214 Gano St, Houston, TX 77009",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 5,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1716,
+      "lot_size": 5000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/4214-gano-st-houston-tx-77009/10060695?lid=11187834"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "54323849",
+    "value": 425000,
+    "label": "1719 Wilde Rock Way, Houston, TX 77018",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1208,
+      "lot_size": 6760,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1719-wilde-rock-way-houston-tx-77018/3234222"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "77991340",
+    "value": 333500,
+    "label": "1711 Big Horn Dr, Houston, TX 77090",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 2856,
+      "lot_size": 9243,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1711-big-horn-dr-houston-tx-77090/3336878"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "95551722",
+    "value": 169990,
+    "label": "8124 Lavender St, Houston, TX 77016",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 18420,
+      "bathrooms_full": null,
+      "bathrooms_half": null,
+      "square_feet": null,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8124-lavender-st-houston-tx-77016/10051142"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "59477789",
+    "value": 199000,
+    "label": "6418 England St, Houston, TX 77021",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": 1,
+      "square_feet": 1583,
+      "lot_size": 4200,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/6418-england-st-houston-tx-77021/10085426"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "80066789",
+    "value": 157000,
+    "label": "3914 Ajax Street St, Houston, TX 77022",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1660,
+      "lot_size": 4000,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/3914-ajax-st-houston-tx-77022/2972889"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "81372048",
+    "value": 440000,
+    "label": "9291 Buffalo Speedway, Houston, TX 77025",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2559,
+      "lot_size": 2387,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9291-buffalo-speedway-houston-tx-77025/3688008"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "47847293",
+    "value": 415000,
+    "label": "2816 Grand Fountains Dr B, Houston, TX 77054",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 2070,
+      "lot_size": 1898,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/2816-grand-fountains-dr-b-houston-tx-77054/14948860"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "31329647",
+    "value": 549000,
+    "label": "737 W 21st St, Houston, TX 77008",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 3,
+      "bathrooms_half": 1,
+      "square_feet": 1638,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/737-w-21st-st-houston-tx-77008/17654690"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "87683150",
+    "value": 325000,
+    "label": "8006 Shiner Ln, Houston, TX 77072",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1712,
+      "lot_size": 7040,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/8006-shiner-ln-houston-tx-77072/3327214"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "18387270",
+    "value": 269900,
+    "label": "1058 Ranch Oak Dr, Houston, TX 77073",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1699,
+      "lot_size": 4725,
+      "property_type": "Single-Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1058-ranch-oak-dr-houston-tx-77073/14833344"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  },
+  {
+    "id": "22114169",
+    "value": 209900,
+    "label": "9026 Madera Rd A, Houston, TX 77078",
+    "metadata": {
+      "city": "houston",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 3,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 3510,
+      "lot_size": null,
+      "property_type": null,
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/9026-madera-rd-a-houston-tx-77078/16578339"
+    },
+    "captured_at": "2026-08-22T19:26:59.491Z"
+  }
+]

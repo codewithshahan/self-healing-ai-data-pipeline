@@ -3,10 +3,13 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "start": "node src/api/server.js",
-    "dev": "nodemon src/api/server.js"
-  },
+
+ "scripts": {
+  "start": "node src/api/server.js",
+  "dev": "nodemon src/api/server.js",
+  "track": "node src/cli/trackTexas.js"
+},
+
   "keywords": [],
   "author": "",
   "license": "ISC",
