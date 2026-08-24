@@ -28,3 +28,18 @@ export async function loadSnapshot(city) {
     return [];
   }
 }
+
+/**
+ * Drops any record we have not seen again in maxAgeDays.
+ * A record missing from one run is normal (small pagination window,
+ * site reordering results). A record missing for weeks is not — it is
+ * safe to assume it is gone and stop carrying it forever [1].
+ */
+
+export function pruneStaleRecords(records, maxAgeDays = 30) {
+  const cutoff = Date.now() - (maxAgeDays * 24 * 60 * 60 * 1000);
+  return records.filter((record) => {
+    const seenAt = new Date(record.captured_at).getTime();
+    return Number.isFinite(seenAt) && seenAt >= cutoff;
+  });
+}

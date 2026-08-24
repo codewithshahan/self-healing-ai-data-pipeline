@@ -1,46 +1,46 @@
 [
   {
-    "id": "NTREIS-21366516",
-    "value": 449000,
-    "label": "2902 State St #22, Dallas, TX 75204",
+    "id": "NTREIS-21367134",
+    "value": 475000209,
+    "label": "6837 Anglebluff Cir, Dallas, TX 75248",
     "metadata": {
       "city": "dallas",
       "currency": "USD",
       "currency_symbol": "$",
-      "bedrooms": 2,
+      "bedrooms": 3,
       "bathrooms_full": 2,
       "bathrooms_half": 1,
-      "square_feet": 1221,
-      "lot_size": 69,
-      "property_type": "Residential - Condo",
+      "square_feet": 2272,
+      "lot_size": 7,
+      "property_type": "Residential - Townhouse",
       "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/2902-state-st-22-dallas-tx-75204/1502673"
+      "product_page_url": "https://www.har.com/homedetail/6837-anglebluff-cir-dallas-tx-75248/8159661"
     },
-    "captured_at": "2026-08-22T13:59:11.102Z"
+    "captured_at": "2026-08-23T13:24:14.206Z"
   },
   {
-    "id": "NTREIS-21363150",
-    "value": 805000,
-    "label": "6330 Ellsworth Ave, Dallas, TX 75214",
+    "id": "NTREIS-21367257",
+    "value": 357500152,
+    "label": "809 Wood River Rd, Dallas, TX 75232",
     "metadata": {
       "city": "dallas",
       "currency": "USD",
       "currency_symbol": "$",
-      "bedrooms": 2,
+      "bedrooms": 4,
       "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1388,
-      "lot_size": 17,
+      "bathrooms_half": 1,
+      "square_feet": 2357,
+      "lot_size": 32,
       "property_type": "Residential - Single Family",
       "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/6330-ellsworth-ave-dallas-tx-75214/12082304"
+      "product_page_url": "https://www.har.com/homedetail/809-wood-river-rd-dallas-tx-75232/1417150"
     },
-    "captured_at": "2026-08-22T13:59:11.101Z"
+    "captured_at": "2026-08-23T13:24:14.207Z"
   },
   {
-    "id": "NTREIS-21366729",
-    "value": 180000,
-    "label": "736 Angus, Dallas, TX 75217",
+    "id": "NTREIS-21367214",
+    "value": 310000284,
+    "label": "3326 Burlingdell Ave, Dallas, TX 75211",
     "metadata": {
       "city": "dallas",
       "currency": "USD",
@@ -48,17 +48,55 @@
       "bedrooms": 2,
       "bathrooms_full": 1,
       "bathrooms_half": null,
-      "square_feet": 1011,
-      "lot_size": 34,
+      "square_feet": 1092,
+      "lot_size": 17,
       "property_type": "Residential - Single Family",
       "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/736-angus-dr-dallas-tx-75217/1447017"
+      "product_page_url": "https://www.har.com/homedetail/3326-burlingdell-ave-dallas-tx-75211/1350684"
     },
-    "captured_at": "2026-08-22T13:59:11.102Z"
+    "captured_at": "2026-08-23T13:24:14.207Z"
+  },
+  {
+    "id": "NTREIS-21363251",
+    "value": 389900214,
+    "label": "1314 Hendricks Ave, Dallas, TX 75216",
+    "metadata": {
+      "city": "dallas",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 1826,
+      "lot_size": 18,
+      "property_type": "Residential - Single Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1314-hendricks-ave-dallas-tx-75216/1337759"
+    },
+    "captured_at": "2026-08-23T13:24:14.207Z"
+  },
+  {
+    "id": "NTREIS-21367290",
+    "value": 699000176,
+    "label": "1729 Boca Chica Dr, Dallas, TX 75232",
+    "metadata": {
+      "city": "dallas",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "bedrooms": 4,
+      "bathrooms_full": 2,
+      "bathrooms_half": null,
+      "square_feet": 3966,
+      "lot_size": 39,
+      "property_type": "Residential - Single Family",
+      "listing_status": "For Sale",
+      "product_page_url": "https://www.har.com/homedetail/1729-boca-chica-dr-dallas-tx-75232/10316855"
+    },
+    "captured_at": "2026-08-23T13:24:14.207Z"
   },
   {
     "id": "NTREIS-21364983",
-    "value": 369500,
+    "value": 369500240,
     "label": "3335 Prescott Ave #3335, Dallas, TX 75219",
     "metadata": {
       "city": "dallas",
@@ -73,956 +111,82 @@
       "listing_status": "For Sale",
       "product_page_url": "https://www.har.com/homedetail/3335-prescott-ave-3335-dallas-tx-75219/1324346"
     },
-    "captured_at": "2026-08-22T13:59:11.102Z"
+    "captured_at": "2026-08-23T13:24:14.207Z"
   },
   {
-    "id": "NTREIS-21364971",
-    "value": 230000,
-    "label": "1513 Cherrycrest St, Dallas, TX 75228",
+    "id": "NTREIS-21365550",
+    "value": 327900202,
+    "label": "6359 Racer Summit Dr, Dallas, TX 75241",
     "metadata": {
       "city": "dallas",
       "currency": "USD",
       "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1268,
-      "lot_size": 6,
-      "property_type": "Residential - Townhouse",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/1513-cherrycrest-st-dallas-tx-75228/1436832"
-    },
-    "captured_at": "2026-08-22T13:59:11.101Z"
-  },
-  {
-    "id": "NTREIS-21362453",
-    "value": 297000,
-    "label": "13704 Flagstone Ln, Dallas, TX 75240",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1084,
-      "lot_size": 9,
-      "property_type": "Residential - Townhouse",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/13704-flagstone-ln-dallas-tx-75240/10592740?lid=11186838"
-    },
-    "captured_at": "2026-08-22T13:59:11.101Z"
-  },
-  {
-    "id": "NTREIS-21366339",
-    "value": 319000,
-    "label": "3225 Turtle Creek Blvd #42, Dallas, TX 75219",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1154,
-      "lot_size": 354,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/3225-turtle-creek-blvd-42-dallas-tx-75219/11122861"
-    },
-    "captured_at": "2026-08-22T13:59:11.101Z"
-  },
-  {
-    "id": "NTREIS-21365640",
-    "value": 550000,
-    "label": "4208 Live Oak St #206, Dallas, TX 75204",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
+      "bedrooms": 3,
       "bathrooms_full": 2,
       "bathrooms_half": 1,
-      "square_feet": 1800,
-      "lot_size": 33,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/4208-live-oak-st-206-dallas-tx-75204/16670095"
-    },
-    "captured_at": "2026-08-22T13:59:11.101Z"
-  },
-  {
-    "id": "NTREIS-21360144",
-    "value": 229900,
-    "label": "1823 Atlas Dr, Dallas, TX 75216",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 868,
-      "lot_size": 19,
+      "square_feet": 1627,
+      "lot_size": 5000,
       "property_type": "Residential - Single Family",
       "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/1823-atlas-dr-dallas-tx-75216/1345665"
+      "product_page_url": "https://www.har.com/homedetail/6359-racer-summit-dr-dallas-tx-75241/16541561"
     },
-    "captured_at": "2026-08-22T13:59:11.101Z"
+    "captured_at": "2026-08-23T13:24:14.207Z"
   },
   {
-    "id": "NTREIS-21366799",
-    "value": 297000,
-    "label": "13702 FLAGSTONE Ln, Dallas, TX 75240",
+    "id": "NTREIS-21365546",
+    "value": 339000220,
+    "label": "10637 Dunaway Dr, Dallas, TX 75228",
     "metadata": {
       "city": "dallas",
       "currency": "USD",
       "currency_symbol": "$",
-      "bedrooms": 2,
+      "bedrooms": 4,
       "bathrooms_full": 2,
       "bathrooms_half": null,
-      "square_feet": 1084,
-      "lot_size": 8,
-      "property_type": "Residential - Townhouse",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/13702-flagstone-ln-dallas-tx-75240/11274283?lid=11186867"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21364038",
-    "value": 159900,
-    "label": "10240 Regal Oaks Dr B, Dallas, TX 75230",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 899,
-      "lot_size": 224,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/10240-regal-oaks-dr-b-dallas-tx-75230/1432265"
-    },
-    "captured_at": "2026-08-22T13:59:11.101Z"
-  },
-  {
-    "id": "NTREIS-21364051",
-    "value": 430000,
-    "label": "3225 Turtle Creek Blvd #1111, Dallas, TX 75219",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1254,
-      "lot_size": 354,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/3225-turtle-creek-blvd-1111-dallas-tx-75219/1509442?lid=11182074"
-    },
-    "captured_at": "2026-08-22T13:59:11.101Z"
-  },
-  {
-    "id": "NTREIS-21358704",
-    "value": 268000,
-    "label": "4242 N Capistrano Dr #177, Dallas, TX 75287",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1551,
-      "lot_size": 2,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/4242-n-capistrano-dr-177-dallas-tx-75287/1075552"
-    },
-    "captured_at": "2026-08-22T13:59:11.101Z"
-  },
-  {
-    "id": "NTREIS-21366558",
-    "value": 125000,
-    "label": "2014 Arizona Ave, Dallas, TX 75216",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 1120,
-      "lot_size": 19,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/2014-arizona-ave-dallas-tx-75216/10600667"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21366131",
-    "value": 99500,
-    "label": "9837 Walnut St S202, Dallas, TX 75243",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1031,
-      "lot_size": 881,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/9837-walnut-st-202-dallas-tx-75243/1509724"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21365909",
-    "value": 229900,
-    "label": "700 S Winnetka Ave, Dallas, TX 75208",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 1015,
-      "lot_size": 18,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/700-s-winnetka-ave-dallas-tx-75208/11988218"
-    },
-    "captured_at": "2026-08-22T13:59:11.101Z"
-  },
-  {
-    "id": "NTREIS-21363499",
-    "value": 489900,
-    "label": "501 S Clinton Ave, Dallas, TX 75208",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1372,
-      "lot_size": 13,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/501-s-clinton-ave-dallas-tx-75208/9562919"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21337432",
-    "value": 289000,
-    "label": "17820 Windflower Way #1002, Dallas, TX 75252",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": 1,
-      "square_feet": 1297,
-      "lot_size": null,
-      "property_type": null,
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/17820-windflower-way-1002-dallas-tx-75252/1024512"
-    },
-    "captured_at": "2026-08-22T13:59:11.101Z"
-  },
-  {
-    "id": "NTREIS-21364482",
-    "value": 139900,
-    "label": "12921 Abrams Rd #208, Dallas, TX 75243",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 887,
-      "lot_size": 326,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/12921-abrams-rd-208-dallas-tx-75243/1467882"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21336098",
-    "value": 415000,
-    "label": "3658 Walnut Hill Ln, Dallas, TX 75229",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1644,
-      "lot_size": 39,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/3658-walnut-hill-ln-dallas-tx-75229/9643730"
-    },
-    "captured_at": "2026-08-22T08:20:55.596Z"
-  },
-  {
-    "id": "NTREIS-21363434",
-    "value": 249900,
-    "label": "6035 Sandhurst Ln B, Dallas, TX 75206",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1346,
-      "lot_size": 411,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/6035-sandhurst-ln-b-dallas-tx-75206/1364235"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21364594",
-    "value": 150000,
-    "label": "2519 Morrell Ave, Dallas, TX 75203",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 806,
-      "lot_size": 18,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/2519-morrell-ave-dallas-tx-75203/8156299"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21362767",
-    "value": 297500,
-    "label": "6435 Oriole Dr #6435, Dallas, TX 75209",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": 1,
-      "square_feet": 1029,
-      "lot_size": 1492,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/6435-oriole-dr-dallas-tx-75209/9893936"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21364173",
-    "value": 89000,
-    "label": "9809 Walnut St E #107, Dallas, TX 75243",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 794,
-      "lot_size": 881,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/9809-walnut-st-107-dallas-tx-75243/11611496"
-    },
-    "captured_at": "2026-08-22T13:59:11.101Z"
-  },
-  {
-    "id": "NTREIS-21366588",
-    "value": 440000,
-    "label": "1900 Caddo St #2, Dallas, TX 75204",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": 1,
-      "square_feet": 1450,
-      "lot_size": 28,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/1900-caddo-st-2-dallas-tx-75204/14795142"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21365668",
-    "value": 175000,
-    "label": "10650 Steppington Dr #211, Dallas, TX 75230",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1197,
-      "lot_size": 478,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/10650-steppington-dr-211-dallas-tx-75230/8898779"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21364796",
-    "value": 445000,
-    "label": "1505 N Garrett Ave #105, Dallas, TX 75206",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": 1,
-      "square_feet": 1560,
-      "lot_size": 27,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/1505-n-garrett-ave-105-dallas-tx-75206/15820365"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21364586",
-    "value": 385000,
-    "label": "3883 Turtle Creek Blvd #2214, Dallas, TX 75219",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1287,
-      "lot_size": 316,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/3883-turtle-creek-blvd-2214-dallas-tx-75219/1314541"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21362077",
-    "value": 435000,
-    "label": "126 S Waverly Dr, Dallas, TX 75208",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 1296,
+      "square_feet": 1544,
       "lot_size": 17,
       "property_type": "Residential - Single Family",
       "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/126-s-waverly-dr-dallas-tx-75208/10524731"
+      "product_page_url": "https://www.har.com/homedetail/10637-dunaway-dr-dallas-tx-75228/9553527"
     },
-    "captured_at": "2026-08-22T13:35:40.127Z"
+    "captured_at": "2026-08-23T13:24:14.207Z"
   },
   {
-    "id": "NTREIS-21364626",
-    "value": 489000,
-    "label": "1771 Mccoy St #205, Dallas, TX 75204",
+    "id": "NTREIS-21365535",
+    "value": 364900178,
+    "label": "6302 Hyena Hollow Dr, Dallas, TX 75241",
     "metadata": {
       "city": "dallas",
       "currency": "USD",
       "currency_symbol": "$",
-      "bedrooms": 2,
+      "bedrooms": 4,
       "bathrooms_full": 2,
       "bathrooms_half": 1,
-      "square_feet": 2071,
-      "lot_size": 81,
-      "property_type": "Residential - Townhouse",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/1771-mccoy-st-205-dallas-tx-75204/15472705"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21357250",
-    "value": 220000,
-    "label": "5138 Amesbury Dr #110, Dallas, TX 75206",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1008,
-      "lot_size": 366,
+      "square_feet": 2054,
+      "lot_size": 5000,
       "property_type": "Residential - Single Family",
       "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/5138-amesbury-dr-110-dallas-tx-75206/1364661"
+      "product_page_url": "https://www.har.com/homedetail/6302-hyena-hollow-dr-dallas-tx-75241/16541551"
     },
-    "captured_at": "2026-08-22T13:35:40.127Z"
+    "captured_at": "2026-08-23T13:24:14.207Z"
   },
   {
-    "id": "NTREIS-21363177",
-    "value": 200000,
-    "label": "2133 Glenfield Ave, Dallas, TX 75224",
+    "id": "NTREIS-21362918",
+    "value": 225000342,
+    "label": "4605 Cedar Springs Rd #218, Dallas, TX 75219",
     "metadata": {
       "city": "dallas",
       "currency": "USD",
       "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1066,
-      "lot_size": 17,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/2133-glenfield-ave-dallas-tx-75224/1382201"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21361999",
-    "value": 229000,
-    "label": "218 N Beacon St #108, Dallas, TX 75214",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1099,
-      "lot_size": 15,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/218-n-beacon-st-108-dallas-tx-75214/1502044?lid=11178461"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21362208",
-    "value": 675000,
-    "label": "6718 Hialeah Dr, Dallas, TX 75214",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1428,
-      "lot_size": 17,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/6718-hialeah-dr-dallas-tx-75214/1364703"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21362482",
-    "value": 159000,
-    "label": "3131 Nutting Dr, Dallas, TX 75227",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
+      "bedrooms": 1,
       "bathrooms_full": 1,
       "bathrooms_half": null,
-      "square_feet": 1368,
-      "lot_size": 22,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/3131-nutting-dr-dallas-tx-75227/9354559"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21363665",
-    "value": 300000,
-    "label": "3518 Linda Dr, Dallas, TX 75220",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 834,
-      "lot_size": 22,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/3518-linda-dr-dallas-tx-75220/1391563"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21362650",
-    "value": 200000,
-    "label": "1517 Britainway Ln, Dallas, TX 75228",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1061,
-      "lot_size": 8,
-      "property_type": "Residential - Townhouse",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/1517-britainway-ln-dallas-tx-75228/1436811"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21363595",
-    "value": 200000,
-    "label": "5928 Harvest Hill Rd, Dallas, TX 75230",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": 1,
-      "square_feet": 1150,
-      "lot_size": 8,
-      "property_type": "Residential - Townhouse",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/5928-harvest-hill-rd-dallas-tx-75230/9554123"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21364405",
-    "value": 190000,
-    "label": "2536 Jennings Ave, Dallas, TX 75216",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 820,
-      "lot_size": 14,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/2536-jennings-ave-dallas-tx-75216/1377193"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21363167",
-    "value": 165000,
-    "label": "5840 Spring Valley Rd #902, Dallas, TX 75254",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1116,
-      "lot_size": 892,
+      "square_feet": 657,
+      "lot_size": 221,
       "property_type": "Residential - Condo",
       "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/5840-spring-valley-rd-902-dallas-tx-75254/1479302?lid=11174401"
+      "product_page_url": "https://www.har.com/homedetail/4605-cedar-springs-rd-218-dallas-tx-75219/1513989"
     },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21364806",
-    "value": 414900,
-    "label": "3922 GILBERT Ave #214, Dallas, TX 75219",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": 1,
-      "square_feet": 1282,
-      "lot_size": 103,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/3922-gilbert-ave-214-dallas-tx-75219/10309019"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21364862",
-    "value": 179900,
-    "label": "5044 Matilda St #123, Dallas, TX 75206",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1055,
-      "lot_size": 304,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/5044-matilda-st-123-dallas-tx-75206/1364639"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21342380",
-    "value": 450000,
-    "label": "2100 N Fitzhugh Ave K, Dallas, TX 75204",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": 1,
-      "square_feet": 1394,
-      "lot_size": 62,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/2100-n-fitzhugh-ave-k-dallas-tx-75204/13468474"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21363988",
-    "value": 499000,
-    "label": "1429 Caddo St F, Dallas, TX 75204",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1974,
-      "lot_size": 4,
-      "property_type": "Residential - Townhouse",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/1429-caddo-st-f-dallas-tx-75204/1471542"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21364074",
-    "value": 475000,
-    "label": "4522 Junius St, Dallas, TX 75246",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 913,
-      "lot_size": 9,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/4522-junius-st-dallas-tx-75246/1310301?lid=11179611"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21348820",
-    "value": 550000,
-    "label": "4211 Rawlins St #418, Dallas, TX 75219",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": 1,
-      "square_feet": 2021,
-      "lot_size": 253,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/4211-rawlins-st-418-dallas-tx-75219/10250048"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21364669",
-    "value": 419000,
-    "label": "3400 Welborn St #107, Dallas, TX 75219",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1392,
-      "lot_size": 164,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/3400-welborn-st-107-dallas-tx-75219/1515381"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21361351",
-    "value": 480000,
-    "label": "5711 Bryan Pkwy #102, Dallas, TX 75206",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": 1,
-      "square_feet": 1527,
-      "lot_size": 17,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/5711-bryan-pkwy-102-dallas-tx-75206/13952179"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21363698",
-    "value": 284900,
-    "label": "1427 Arizona Ave, Dallas, TX 75216",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 1058,
-      "lot_size": 16,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/1427-arizona-ave-dallas-tx-75216/1339537"
-    },
-    "captured_at": "2026-08-22T13:35:40.127Z"
-  },
-  {
-    "id": "NTREIS-21360937",
-    "value": 265000,
-    "label": "10611 Hermosa Dr, Dallas, TX 75218",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 882,
-      "lot_size": 17,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/10611-hermosa-dr-dallas-tx-75218/1361585"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21363846",
-    "value": 400000,
-    "label": "124 E 6th St, Dallas, TX 75203",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 1035,
-      "lot_size": 12,
-      "property_type": "Residential - Single Family",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/124-e-6th-st-dallas-tx-75203/11283179"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21363437",
-    "value": 140000,
-    "label": "4845 Cedar Springs Rd #173, Dallas, TX 75219",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 1,
-      "bathrooms_half": null,
-      "square_feet": 841,
-      "lot_size": null,
-      "property_type": null,
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/4845-cedar-springs-rd-173-dallas-tx-75219/1328846"
-    },
-    "captured_at": "2026-08-22T13:59:11.102Z"
-  },
-  {
-    "id": "NTREIS-21366506",
-    "value": 220000,
-    "label": "10111 Regal Park Ln #208, Dallas, TX 75230",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": null,
-      "square_feet": 1050,
-      "lot_size": 182,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/10111-regal-park-ln-208-dallas-tx-75230/1509005"
-    },
-    "captured_at": "2026-08-22T13:59:11.101Z"
-  },
-  {
-    "id": "NTREIS-21365117",
-    "value": 539500,
-    "label": "4717 McKinney Ave G, Dallas, TX 75205",
-    "metadata": {
-      "city": "dallas",
-      "currency": "USD",
-      "currency_symbol": "$",
-      "bedrooms": 2,
-      "bathrooms_full": 2,
-      "bathrooms_half": 1,
-      "square_feet": 1171,
-      "lot_size": 42,
-      "property_type": "Residential - Condo",
-      "listing_status": "For Sale",
-      "product_page_url": "https://www.har.com/homedetail/4717-mckinney-ave-g-dallas-tx-75205/8838231"
-    },
-    "captured_at": "2026-08-22T13:59:11.101Z"
+    "captured_at": "2026-08-23T13:24:14.207Z"
   }
 ]
